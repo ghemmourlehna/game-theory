@@ -1,0 +1,159 @@
+{
+  "stage": "validation",
+  "instances": [
+    "eil76",
+    "berlin52",
+    "schwefel",
+    "levy"
+  ],
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029
+  ],
+  "budget": 100000,
+  "configs": {
+    "AMA-DCG": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "GA-original": {
+      "method": "ga-original",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "Nash-V1": {
+      "method": "nash-v1",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "no-congestion": {
+      "method": "nash-v24-old-scale-tune-zero",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "no-diversity": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "no-floor": {
+      "method": "nash-v24-old-scale-tune-free",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "legacy-reward": {
+      "method": "nash-v24-old-scale-tune-legacy",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "uniform": {
+      "method": "uniform-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "ucb": {
+      "method": "ucb-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "pursuit": {
+      "method": "pursuit-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "replicator": {
+      "method": "replicator-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "fixed-0": {
+      "method": "fixed-0-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "fixed-1": {
+      "method": "fixed-1-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "fixed-2": {
+      "method": "fixed-2-v23-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    }
+  },
+  "labels": {
+    "c86cedfb2e973007": "AMA-DCG",
+    "98f15d93c3524cc5": "GA-original",
+    "1d52987d18805dc1": "Nash-V1",
+    "501a9253b7bda193": "no-congestion",
+    "9de6280b9f2ce5b0": "no-diversity",
+    "de9b075b6ad53c16": "no-floor",
+    "85be0851571cbf07": "legacy-reward",
+    "336ddb2189c4dcfa": "uniform",
+    "e2743d4c7816f657": "ucb",
+    "a7a6785fe10adce2": "pursuit",
+    "2b72c27f67ac4667": "replicator",
+    "a9aa20032198c267": "fixed-0",
+    "218bf6fff6776683": "fixed-1",
+    "26c6836aa06b80cc": "fixed-2"
+  },
+  "reference": "c86cedfb2e973007"
+}

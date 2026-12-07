@@ -1,0 +1,68 @@
+[
+  {
+    "config": {
+      "method": "nash-v1",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "rank": 2.5,
+    "id": "1d52987d18805dc1"
+  },
+  {
+    "config": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "rank": 2.5,
+    "id": "c86cedfb2e973007"
+  },
+  {
+    "config": {
+      "method": "nash-v24-old-scale-tune-legacy",
+      "beta": 0.3,
+      "diversity": 0.1,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "rank": 3.75,
+    "id": "92d18a85a159108a"
+  },
+  {
+    "config": {
+      "method": "nash-v24-old",
+      "beta": 0.3,
+      "diversity": 0.1,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "rank": 3.75,
+    "id": "a97d6e1c819548ec"
+  },
+  {
+    "config": {
+      "method": "nash-v24-old-tune-legacy",
+      "beta": 0.3,
+      "diversity": 0.3,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "rank": 4.0,
+    "id": "9486bf56245e613c"
+  },
+  {
+    "config": {
+      "method": "nash-v24-old",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.05,
+      "beta_max": 0.6
+    },
+    "rank": 4.5,
+    "id": "0679b12d52a14de9"
+  }
+]

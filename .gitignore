@@ -1,0 +1,19 @@
+# Resultats experimentaux volumineux
+/01_Code_source/02_Resultats/sensitivity/results.jsonl
+/01_Code_source/02_Resultats/validation/results.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+*.tmp
+*.log

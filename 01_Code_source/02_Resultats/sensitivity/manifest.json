@@ -1,0 +1,129 @@
+{
+  "stage": "sensitivity",
+  "instances": [
+    "eil51",
+    "eil101",
+    "rastrigin",
+    "rosenbrock"
+  ],
+  "seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029
+  ],
+  "budget": 100000,
+  "configs": {
+    "beta-0": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0,
+      "beta_max": 0
+    },
+    "beta-0.25": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.25,
+      "beta_max": 0.25
+    },
+    "beta-0.5": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 0.5,
+      "beta_max": 0.5
+    },
+    "beta-1": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "beta-2": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 2,
+      "beta_max": 2
+    },
+    "diversity-0": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "diversity-0.1": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.1,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "diversity-0.3": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.3,
+      "beta_min": 1,
+      "beta_max": 1
+    },
+    "window-10": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1,
+      "window": 10
+    },
+    "window-60": {
+      "method": "nash-v24-old-scale",
+      "beta": 0.3,
+      "diversity": 0.15,
+      "beta_min": 1,
+      "beta_max": 1,
+      "window": 60
+    }
+  },
+  "labels": {
+    "f032a4aa1e776c16": "beta-0",
+    "751a8a9354347bd7": "beta-0.25",
+    "b1a34af3e162b8ae": "beta-0.5",
+    "c86cedfb2e973007": "beta-1",
+    "58ec80fa527aa771": "beta-2",
+    "9de6280b9f2ce5b0": "diversity-0",
+    "8afaa97ecdbe3240": "diversity-0.1",
+    "42427c4a2fd3af7c": "diversity-0.3",
+    "0c14ce9c601fddbc": "window-10",
+    "8f19dadde6673e41": "window-60"
+  },
+  "reference": "c86cedfb2e973007"
+}
